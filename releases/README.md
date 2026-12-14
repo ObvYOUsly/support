@@ -3,6 +3,7 @@
 What's new, improved and fixed in each release. Downloads live on [obvyously.com](https://obvyously.com).
 
 - [ProERD](proerd/)
-- [IvoryPostgreSQL](ivorypostgresql/)
+- [Ivory Postgres](ivorypostgres/)
+- [Ivory CLI Postgres](ivoryclipostgres/)
 
 Want release news as it happens? Watch this repo's releases, or join `#announcements` on [Discord](https://discord.gg/2sfttxaKPk).

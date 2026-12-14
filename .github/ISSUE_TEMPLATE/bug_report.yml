@@ -15,7 +15,8 @@ body:
       label: Product
       options:
         - ProERD
-        - IvoryPostgreSQL
+        - Ivory Postgres
+        - Ivory CLI Postgres
     validations:
       required: true
 

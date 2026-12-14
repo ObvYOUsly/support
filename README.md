@@ -15,7 +15,8 @@ This is the public support hub for every ObvYOUsly product. Report a bug, ask fo
 | Product | What it does |
 | --- | --- |
 | **ProERD** | Entity relationship diagramming and schema management across databases |
-| **IvoryPostgreSQL** | A fast, native PostgreSQL management tool with privacy-respecting AI and LAN collaboration |
+| **Ivory Postgres** | A fast, native PostgreSQL management tool with privacy-respecting AI and LAN collaboration |
+| **Ivory CLI Postgres** | A PostgreSQL schema diff for your CI/CD pipeline that compares meaning, not text |
 
 ---
 
