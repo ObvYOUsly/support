@@ -1,0 +1,97 @@
+name: 🐞 Bug report
+description: Something isn't working the way it should.
+title: "[Bug] "
+labels: ["type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! 🙏
+        **This repo is public.** Please don't include license keys, machine IDs, passwords, connection strings, or customer data.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - ProERD
+        - IvoryPostgreSQL
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How badly does this affect you?
+      options:
+        - Critical (data loss or crash)
+        - High (a major feature is broken, no workaround)
+        - Medium (broken, but there's a workaround)
+        - Low (cosmetic or minor annoyance)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: release-level
+    attributes:
+      label: Release level
+      options:
+        - Stable
+        - Beta
+        - Preview / nightly
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "e.g. 2026.12.7"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: OS / environment
+      placeholder: "e.g. Windows 11, PostgreSQL 17"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Tell us what happened and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See error ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Drag and drop files here. Please remove anything sensitive first.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and this hasn't been reported yet.
+          required: true
+        - label: I didn't include license keys, passwords, or personal or customer data.
+          required: true

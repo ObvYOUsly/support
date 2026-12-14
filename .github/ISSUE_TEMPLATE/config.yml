@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Ask a question (GitHub Discussions)
+    url: https://github.com/ObvYOUsly/support/discussions
+    about: How-to questions and general help from us and the community.
+  - name: 🎧 Ask on Discord (#help)
+    url: https://discord.gg/2sfttxaKPk
+    about: Chat with the team and other users in real time.
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/ObvYOUsly/support/security/advisories/new
+    about: Please report vulnerabilities privately, never in a public issue.
+  - name: ⬇️ Downloads, licenses and billing
+    url: https://obvyously.com
+    about: Download products, buy or manage licenses on our website.

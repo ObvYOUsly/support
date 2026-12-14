@@ -1,0 +1,8 @@
+# 📝 Release Notes
+
+What's new, improved and fixed in each release. Downloads live on [obvyously.com](https://obvyously.com).
+
+- [ProERD](proerd/)
+- [IvoryPostgreSQL](ivorypostgresql/)
+
+Want release news as it happens? Watch this repo's releases, or join `#announcements` on [Discord](https://discord.gg/2sfttxaKPk).

@@ -1,0 +1,77 @@
+name: ✨ Feature request
+description: Suggest an idea or improvement.
+title: "[Feature] "
+labels: ["type:feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We love hearing your ideas! 💡
+        **This repo is public.** Please don't include license keys, passwords, or customer data.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - ProERD
+        - IvoryPostgreSQL
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: How much do you need this?
+      options:
+        - Critical (it's blocking my work)
+        - High (it would make a big difference)
+        - Medium (nice to have soon)
+        - Low (someday would be great)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: release-level
+    attributes:
+      label: Release level you're using
+      options:
+        - Stable
+        - Beta
+        - Preview / nightly
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "e.g. 2026.12.7"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like?
+      description: Describe the problem you're trying to solve and the feature that would help.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything else?
+      description: Workarounds you use today, examples from other tools, mockups or screenshots.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and this hasn't been requested yet.
+          required: true
+        - label: I didn't include license keys, passwords, or personal or customer data.
+          required: true
