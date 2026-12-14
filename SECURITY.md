@@ -4,7 +4,7 @@ We take the security of ObvYOUsly products seriously, and we appreciate your hel
 
 ## Reporting a vulnerability
 
-**Please don't report security issues in public issues, Discussions, or Discord.**
+**Please don't report security issues in public issues or on Discord.**
 
 Instead, report them privately:
 

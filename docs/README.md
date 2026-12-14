@@ -5,7 +5,7 @@ Pick your product to get started:
 - [ProERD](proerd/)
 - [IvoryPostgreSQL](ivorypostgresql/)
 
-Docs are growing all the time. Can't find what you need? Ask in [GitHub Discussions](https://github.com/ObvYOUsly/support/discussions) or on [Discord](https://discord.gg/2sfttxaKPk).
+Docs are growing all the time. Can't find what you need? Ask in `#support` on [Discord](https://discord.gg/2sfttxaKPk).
 
 ## Writing docs (for staff)
 

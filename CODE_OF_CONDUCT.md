@@ -23,7 +23,7 @@ We welcome everyone, whatever their experience level, background, identity, or t
 
 ## Where this applies
 
-This code covers this repository, GitHub Discussions, our Discord server, and any other ObvYOUsly community space.
+This code covers this repository, our Discord server, and any other ObvYOUsly community space.
 
 ## Reporting and enforcement
 

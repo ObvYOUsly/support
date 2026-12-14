@@ -1,0 +1,77 @@
+name: 🧾 Download, license or billing problem
+description: Trouble downloading, installing, activating a license, or with a purchase.
+title: "[License] "
+labels: ["type:licensing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry you've hit a snag! We'll get it sorted. 🙏
+
+        > [!WARNING]
+        > **This repo is public.** Never paste license keys, machine IDs, order numbers, payment details, email addresses, or other personal data here.
+        > Just describe the problem. If we need account details, we'll arrange a private way to share them.
+
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - ProERD
+        - IvoryPostgreSQL
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: What's the problem with?
+      options:
+        - Downloading or installing
+        - Updating to a new version
+        - Activating or validating a license
+        - Buying a license or checkout
+        - Billing, invoices or refunds
+        - Something else
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version (if installed)
+      placeholder: "e.g. 2026.12.7"
+    validations:
+      required: false
+
+  - type: input
+    id: environment
+    attributes:
+      label: OS / environment
+      placeholder: "e.g. Windows 11, macOS 15"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Tell us what you were trying to do, what happened instead, and any error message you saw.
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop here. Please blur or crop out keys, order numbers and personal details first.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before you submit
+      options:
+        - label: I didn't include license keys, machine IDs, order numbers, payment details, or personal data.
+          required: true

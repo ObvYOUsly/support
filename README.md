@@ -6,8 +6,7 @@ This is the public support hub for every ObvYOUsly product. Report a bug, ask fo
 
 [![Report a bug](https://img.shields.io/badge/🐞_Report_a_bug-d73a4a?style=for-the-badge)](https://github.com/obvyously/support/issues/new?template=bug_report.yml)
 [![Request a feature](https://img.shields.io/badge/✨_Request_a_feature-1f6feb?style=for-the-badge)](https://github.com/obvyously/support/issues/new?template=feature_request.yml)
-[![Ask a question](https://img.shields.io/badge/💬_Ask_a_question-8957e5?style=for-the-badge)](https://github.com/obvyously/support/discussions)
-[![Join our Discord](https://img.shields.io/badge/Discord-Join_us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/2sfttxaKPk)
+[![Ask on Discord](https://img.shields.io/badge/Ask_a_question-on_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/2sfttxaKPk)
 
 ---
 
@@ -27,10 +26,11 @@ This is the public support hub for every ObvYOUsly product. Report a bug, ask fo
 | 📋 Browse, follow, or submit issues | [All issues](https://github.com/ObvYOUsly/support/issues) |
 | 🐞 Report something that's broken | [Open a bug report](https://github.com/obvyously/support/issues/new?template=bug_report.yml) |
 | ✨ Suggest an idea or improvement | [Open a feature request](https://github.com/obvyously/support/issues/new?template=feature_request.yml) |
-| 💬 Ask a "how do I...?" question | [GitHub Discussions](https://github.com/obvyously/support/discussions) or `#help` on [Discord](https://discord.gg/2sfttxaKPk) |
+| 💬 Ask a "how do I...?" question | `#support` on [Discord](https://discord.gg/2sfttxaKPk) |
 | 📖 Read the docs | [`/docs`](docs/) (coming soon at **docs.obvyously.com**) |
 | 📝 See what changed in a release | [`/releases`](releases/) |
 | ⬇️ Download or buy a license | [obvyously.com](https://obvyously.com) |
+| 🧾 Get help with a download, license, or billing problem | [Download, license or billing form](https://github.com/ObvYOUsly/support/issues/new?template=licensing_billing.yml) |
 | 🔒 Report a security issue | **Privately**, please. See [Security](#-security) below |
 
 ---
@@ -54,11 +54,9 @@ Our issue forms walk you through everything, so there's no blank page to stare a
 Come hang out! Our [Discord server](https://discord.gg/2sfttxaKPk) has:
 
 - **`#announcements`**: release news, straight from us
-- **`#help`**: community Q&A, one post per question
+- **`#support`**: community Q&A, one post per question
 - **`#support-feed`**: a live feed of new issues from this repo
 - **Product channels**: `#proerd`, `#ivorypostgresql`, `#peekaview`, `#procontrols`
-
-Questions asked in GitHub Discussions show up in Discord too, so ask wherever you're comfortable.
 
 ---
 
