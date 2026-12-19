@@ -5,6 +5,8 @@ Pick your product to get started:
 - [ProERD](proerd/)
 - [Ivory Postgres](ivorypostgres/)
 - [Ivory CLI Postgres](ivoryclipostgres/)
+- [OctavoSQL](octavosql/)
+- [OctavoSQL CLI](octavosqlcli/)
 
 Docs are growing all the time. Can't find what you need? Ask in `#support` on [Discord](https://discord.gg/2sfttxaKPk).
 

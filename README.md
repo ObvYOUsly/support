@@ -17,6 +17,8 @@ This is the public support hub for every ObvYOUsly product. Report a bug, ask fo
 | **ProERD** | Entity relationship diagramming and schema management across databases |
 | **Ivory Postgres** | A fast, native PostgreSQL management tool with privacy-respecting AI and LAN collaboration |
 | **Ivory CLI Postgres** | A PostgreSQL schema diff for your CI/CD pipeline that compares meaning, not text |
+| **OctavoSQL** *(alpha)* | A fast, native SQL Server management tool for Windows, macOS and Linux, with AI built in |
+| **OctavoSQL CLI** *(alpha)* | A SQL Server schema diff for your CI/CD pipeline that compares meaning, not text |
 
 ---
 
