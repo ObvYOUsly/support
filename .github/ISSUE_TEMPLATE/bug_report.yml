@@ -17,6 +17,8 @@ body:
         - ProERD
         - Ivory Postgres
         - Ivory CLI Postgres
+        - OctavoSQL
+        - OctavoSQL CLI
     validations:
       required: true
 
